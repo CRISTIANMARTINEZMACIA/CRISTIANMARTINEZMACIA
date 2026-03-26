@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+🌐  **DESARROLLADOR WEB - FULLSTACK - REACT - ANGULAR - FASTAPI - MICRONAUT - SPRING BOOT**
+
+:computer: **CODIFICAR ES CREAR VIDA**😄
+
+:eyeglasses: **SI NO SE SABE, SE APRENDE**
+
+### Vias de contactos
+
+![website](https://img.shields.io/website?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fcristian-camilo-martinez-macia-6272bb239%2F
+)
 <!--
 **CRISTIANMARTINEZMACIA/CRISTIANMARTINEZMACIA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
